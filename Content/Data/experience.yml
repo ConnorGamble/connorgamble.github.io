@@ -4,8 +4,7 @@
 roles:
   - title: Software Engineer
     org: PebblePad
-    period: April 2021 - Present
-    current: true
+    period: April 2021 - November 2026
     highlights:
       - Introduced a Personal Data tag across every company data structure, backed by analysers that enforce it on all Mongo and Postgres properties, so personal data is traceable and ready for anonymisation.
       - Delivered a compliance tool that finds and deletes records that should no longer be held, and a recovery tool that restored records from backup after a legacy purging system removed them.
