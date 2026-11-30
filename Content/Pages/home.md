@@ -1,5 +1,5 @@
 ---
-title: Yo, I'm Connor
+title: Hello, I'm Connor
 accent: Connor
 ---
 I have almost ten years worth of experience within C# that ranges from building customer facing features in order to fulfil their requirements all the way down to deep backend architectural migrations which support scaling architecture.
